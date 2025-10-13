@@ -135,6 +135,7 @@ GameObject:
   - component: {fileID: 287292802596968946}
   - component: {fileID: 6579953934856070103}
   - component: {fileID: 4541775375616943817}
+  - component: {fileID: 8119669701263111171}
   m_Layer: 0
   m_Name: Player Rocket
   m_TagString: Untagged
@@ -396,6 +397,18 @@ MonoBehaviour:
   crashClip: {fileID: 8300000, guid: bd272ce9c6fd982428445eb60a14c0b2, type: 3}
   explosionPS: {fileID: 1198518060182386001}
   successPS: {fileID: 1725920226823382228}
+--- !u!114 &8119669701263111171
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 917005481234068477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cae9d26331c81ae448cf6a4f65bdad88, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &7044724486740754187
 GameObject:
   m_ObjectHideFlags: 0
